@@ -1,0 +1,56 @@
+# eligible = isolated CPUs (isolcpus=), largest cpu_capacity only
+isolated 1-2,25-26
+nohz_full -
+cpu 0 package 0 core_siblings 0,31 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 1 package 0 core_siblings 1,25 llc_shared_with 0-11,24-35 capacity 1024 eligible 1
+cpu 2 package 0 core_siblings 2,26 llc_shared_with 0-11,24-35 capacity 1024 eligible 1
+cpu 3 package 0 core_siblings 3,27 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 4 package 0 core_siblings 4,28 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 5 package 0 core_siblings 5,29 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 6 package 0 core_siblings 6,30 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 7 package 0 core_siblings 7,24 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 8 package 0 core_siblings 8,32 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 9 package 0 core_siblings 9,33 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 10 package 0 core_siblings 10,34 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 11 package 0 core_siblings 11,35 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 12 package 1 core_siblings 12,36 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 13 package 1 core_siblings 13,37 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 14 package 1 core_siblings 14,38 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 15 package 1 core_siblings 15,39 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 16 package 1 core_siblings 16,40 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 17 package 1 core_siblings 17,41 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 18 package 1 core_siblings 18,42 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 19 package 1 core_siblings 19,43 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 20 package 1 core_siblings 20,44 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 21 package 1 core_siblings 21,45 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 22 package 1 core_siblings 22,46 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 23 package 1 core_siblings 23,47 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 24 package 0 core_siblings 7,24 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 25 package 0 core_siblings 1,25 llc_shared_with 0-11,24-35 capacity 1024 eligible 1
+cpu 26 package 0 core_siblings 2,26 llc_shared_with 0-11,24-35 capacity 1024 eligible 1
+cpu 27 package 0 core_siblings 3,27 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 28 package 0 core_siblings 4,28 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 29 package 0 core_siblings 5,29 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 30 package 0 core_siblings 6,30 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 31 package 0 core_siblings 0,31 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 32 package 0 core_siblings 8,32 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 33 package 0 core_siblings 9,33 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 34 package 0 core_siblings 10,34 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 35 package 0 core_siblings 11,35 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 36 package 1 core_siblings 12,36 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 37 package 1 core_siblings 13,37 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 38 package 1 core_siblings 14,38 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 39 package 1 core_siblings 15,39 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 40 package 1 core_siblings 16,40 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 41 package 1 core_siblings 17,41 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 42 package 1 core_siblings 18,42 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 43 package 1 core_siblings 19,43 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 44 package 1 core_siblings 20,44 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 45 package 1 core_siblings 21,45 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 46 package 1 core_siblings 22,46 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 47 package 1 core_siblings 23,47 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+placement samecpu 1 1 llc_shared 1
+placement smt 1 25 llc_shared 1
+placement cross 1 2 llc_shared 1
+suggested_isolation 1-2,25-26
+suggested_housekeeping 0,3-24,27-47

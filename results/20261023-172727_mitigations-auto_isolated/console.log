@@ -1,0 +1,431 @@
+
+== topology
+# eligible = isolated CPUs (isolcpus=), largest cpu_capacity only
+isolated 1-2,25-26
+nohz_full -
+cpu 0 package 0 core_siblings 0,31 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 1 package 0 core_siblings 1,25 llc_shared_with 0-11,24-35 capacity 1024 eligible 1
+cpu 2 package 0 core_siblings 2,26 llc_shared_with 0-11,24-35 capacity 1024 eligible 1
+cpu 3 package 0 core_siblings 3,27 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 4 package 0 core_siblings 4,28 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 5 package 0 core_siblings 5,29 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 6 package 0 core_siblings 6,30 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 7 package 0 core_siblings 7,24 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 8 package 0 core_siblings 8,32 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 9 package 0 core_siblings 9,33 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 10 package 0 core_siblings 10,34 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 11 package 0 core_siblings 11,35 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 12 package 1 core_siblings 12,36 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 13 package 1 core_siblings 13,37 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 14 package 1 core_siblings 14,38 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 15 package 1 core_siblings 15,39 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 16 package 1 core_siblings 16,40 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 17 package 1 core_siblings 17,41 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 18 package 1 core_siblings 18,42 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 19 package 1 core_siblings 19,43 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 20 package 1 core_siblings 20,44 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 21 package 1 core_siblings 21,45 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 22 package 1 core_siblings 22,46 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 23 package 1 core_siblings 23,47 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 24 package 0 core_siblings 7,24 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 25 package 0 core_siblings 1,25 llc_shared_with 0-11,24-35 capacity 1024 eligible 1
+cpu 26 package 0 core_siblings 2,26 llc_shared_with 0-11,24-35 capacity 1024 eligible 1
+cpu 27 package 0 core_siblings 3,27 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 28 package 0 core_siblings 4,28 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 29 package 0 core_siblings 5,29 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 30 package 0 core_siblings 6,30 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 31 package 0 core_siblings 0,31 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 32 package 0 core_siblings 8,32 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 33 package 0 core_siblings 9,33 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 34 package 0 core_siblings 10,34 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 35 package 0 core_siblings 11,35 llc_shared_with 0-11,24-35 capacity 1024 eligible 0
+cpu 36 package 1 core_siblings 12,36 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 37 package 1 core_siblings 13,37 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 38 package 1 core_siblings 14,38 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 39 package 1 core_siblings 15,39 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 40 package 1 core_siblings 16,40 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 41 package 1 core_siblings 17,41 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 42 package 1 core_siblings 18,42 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 43 package 1 core_siblings 19,43 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 44 package 1 core_siblings 20,44 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 45 package 1 core_siblings 21,45 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 46 package 1 core_siblings 22,46 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+cpu 47 package 1 core_siblings 23,47 llc_shared_with 12-23,36-47 capacity 1024 eligible 0
+placement samecpu 1 1 llc_shared 1
+placement smt 1 25 llc_shared 1
+placement cross 1 2 llc_shared 1
+suggested_isolation 1-2,25-26
+suggested_housekeeping 0,3-24,27-47
+
+== capturing environment -> results/20261023-172727_mitigations-auto_isolated/env.txt
+
+== checking preconditions
+
+== measuring core clocks
+cpu1 measured MHz: 3775.6 3775.7 3775.7 3775.8 3775.9 (spread 0.01%), cpufreq reports 3800.0 MHz
+cpu2 measured MHz: 3775.5 3775.5 3775.6 3775.9 3775.9 (spread 0.01%), cpufreq reports 3800.0 MHz
+cpu25 measured MHz: 3775.7 3775.7 3775.7 3775.8 3775.8 (spread 0.00%), cpufreq reports 3800.0 MHz
+mitigations=auto on the kernel command line; 9 vulnerability entries report an active mitigation
+
+== sampling CPU utilisation and idle states for 3 s
+utilisation (% of one CPU): total 0.0
+utilisation (% of one CPU): cpu1 0.0
+utilisation (% of one CPU): cpu2 0.0
+utilisation (% of one CPU): cpu25 0.0
+
+== all preconditions met
+
+== timer overhead -> results/20261023-172727_mitigations-auto_isolated/timer_overhead.txt
+clocksource tsc (vdso yes)
+clock_getres_ns 1
+cpu 1
+samples 1000000
+timer_overhead_ns min 14 p50 16 p90 17 p99 19 p99.9 21 max 5028
+# Each value is the difference between two back-to-back clock_gettime(CLOCK_MONOTONIC)
+# calls: the cost of one clock read as it appears inside every timed round trip.
+# It is reported, not subtracted from any latency.
+
+== correctness pass: 66 configurations, every byte of every echo compared
+all 66 configurations transferred data correctly
+
+== sweep: 66 configurations x 5 repetitions = 330 runs
+[1/330] shm/futex 65536 B cross rep 1 cpus 1,2: one-way p50 12.59 us  p99 12.97 us  p99.99 16.79 us  max 49.66 us  (3776 MHz, 2.00 syscalls/RTT)
+[2/330] uds/na 256 B samecpu rep 1 cpus 1,1: one-way p50 2.31 us  p99 3.04 us  p99.99 5.55 us  max 16.73 us  (3776 MHz, 2.00 syscalls/RTT)
+[3/330] shm/futex 1024 B samecpu rep 1 cpus 1,1: one-way p50 1.33 us  p99 1.68 us  p99.99 3.40 us  max 5.76 us  (3776 MHz, 1.08 syscalls/RTT)
+[4/330] shm/busypoll 1024 B smt rep 1 cpus 1,25: one-way p50 0.07 us  p99 0.08 us  p99.99 0.08 us  max 2.18 us  (3776 MHz, 0.00 syscalls/RTT)
+[5/330] uds/na 4096 B samecpu rep 1 cpus 1,1: one-way p50 2.76 us  p99 3.51 us  p99.99 6.12 us  max 8.41 us  (3776 MHz, 2.00 syscalls/RTT)
+[6/330] tcp/na 256 B cross rep 1 cpus 1,2: one-way p50 5.73 us  p99 5.98 us  p99.99 9.21 us  max 12.46 us  (3776 MHz, 2.00 syscalls/RTT)
+[7/330] tcp/na 1024 B smt rep 1 cpus 1,25: one-way p50 5.36 us  p99 5.68 us  p99.99 8.02 us  max 9.84 us  (3776 MHz, 2.00 syscalls/RTT)
+[8/330] tcp/na 4096 B smt rep 1 cpus 1,25: one-way p50 5.69 us  p99 6.21 us  p99.99 8.46 us  max 9.56 us  (3776 MHz, 2.00 syscalls/RTT)
+[9/330] shm/busypoll 1024 B cross rep 1 cpus 1,2: one-way p50 0.45 us  p99 0.55 us  p99.99 0.71 us  max 4.72 us  (3776 MHz, 0.00 syscalls/RTT)
+[10/330] shm/futex 64 B cross rep 1 cpus 1,2: one-way p50 2.76 us  p99 2.88 us  p99.99 4.94 us  max 7.52 us  (3776 MHz, 2.00 syscalls/RTT)
+[11/330] uds/na 16384 B samecpu rep 1 cpus 1,1: one-way p50 3.49 us  p99 4.26 us  p99.99 7.46 us  max 8.42 us  (3776 MHz, 2.00 syscalls/RTT)
+[12/330] shm/busypoll 256 B smt rep 1 cpus 1,25: one-way p50 0.04 us  p99 0.05 us  p99.99 0.05 us  max 2.84 us  (3776 MHz, 0.00 syscalls/RTT)
+[13/330] tcp/na 16384 B smt rep 1 cpus 1,25: one-way p50 6.40 us  p99 6.55 us  p99.99 9.95 us  max 13.72 us  (3776 MHz, 2.00 syscalls/RTT)
+[14/330] tcp/na 1024 B samecpu rep 1 cpus 1,1: one-way p50 3.67 us  p99 4.17 us  p99.99 6.80 us  max 8.83 us  (3776 MHz, 2.00 syscalls/RTT)
+[15/330] uds/na 1024 B samecpu rep 1 cpus 1,1: one-way p50 2.41 us  p99 3.15 us  p99.99 5.93 us  max 10.26 us  (3776 MHz, 2.00 syscalls/RTT)
+[16/330] uds/na 64 B samecpu rep 1 cpus 1,1: one-way p50 2.31 us  p99 3.06 us  p99.99 5.85 us  max 8.35 us  (3776 MHz, 2.00 syscalls/RTT)
+[17/330] shm/busypoll 4096 B smt rep 1 cpus 1,25: one-way p50 0.14 us  p99 0.16 us  p99.99 0.18 us  max 2.98 us  (3776 MHz, 0.00 syscalls/RTT)
+[18/330] tcp/na 256 B samecpu rep 1 cpus 1,1: one-way p50 3.64 us  p99 4.15 us  p99.99 7.21 us  max 14.65 us  (3776 MHz, 2.00 syscalls/RTT)
+[19/330] tcp/na 64 B samecpu rep 1 cpus 1,1: one-way p50 3.66 us  p99 4.16 us  p99.99 7.32 us  max 14.73 us  (3776 MHz, 2.00 syscalls/RTT)
+[20/330] uds/na 65536 B smt rep 1 cpus 1,25: one-way p50 9.95 us  p99 10.14 us  p99.99 13.55 us  max 33.33 us  (3776 MHz, 2.00 syscalls/RTT)
+[21/330] uds/na 256 B cross rep 1 cpus 1,2: one-way p50 2.87 us  p99 4.33 us  p99.99 6.28 us  max 7.92 us  (3776 MHz, 2.00 syscalls/RTT)
+[22/330] shm/futex 4096 B cross rep 1 cpus 1,2: one-way p50 3.56 us  p99 3.75 us  p99.99 5.74 us  max 7.65 us  (3776 MHz, 2.00 syscalls/RTT)
+[23/330] shm/futex 65536 B samecpu rep 1 cpus 1,1: one-way p50 4.41 us  p99 4.71 us  p99.99 7.98 us  max 13.38 us  (3776 MHz, 1.00 syscalls/RTT)
+[24/330] uds/na 1024 B cross rep 1 cpus 1,2: one-way p50 3.02 us  p99 4.60 us  p99.99 6.82 us  max 9.09 us  (3776 MHz, 2.00 syscalls/RTT)
+[25/330] shm/busypoll 256 B cross rep 1 cpus 1,2: one-way p50 0.23 us  p99 0.32 us  p99.99 0.40 us  max 2.48 us  (3776 MHz, 0.00 syscalls/RTT)
+[26/330] tcp/na 16384 B cross rep 1 cpus 1,2: one-way p50 8.55 us  p99 8.79 us  p99.99 12.12 us  max 15.07 us  (3776 MHz, 2.00 syscalls/RTT)
+[27/330] shm/futex 16384 B samecpu rep 1 cpus 1,1: one-way p50 2.06 us  p99 2.37 us  p99.99 4.58 us  max 7.55 us  (3776 MHz, 1.02 syscalls/RTT)
+[28/330] shm/busypoll 65536 B smt rep 1 cpus 1,25: one-way p50 3.12 us  p99 3.19 us  p99.99 5.38 us  max 8.09 us  (3776 MHz, 0.00 syscalls/RTT)
+[29/330] shm/busypoll 16384 B cross rep 1 cpus 1,2: one-way p50 3.27 us  p99 3.36 us  p99.99 5.71 us  max 7.53 us  (3776 MHz, 0.00 syscalls/RTT)
+[30/330] tcp/na 4096 B samecpu rep 1 cpus 1,1: one-way p50 3.96 us  p99 4.32 us  p99.99 7.67 us  max 10.38 us  (3776 MHz, 2.00 syscalls/RTT)
+[31/330] tcp/na 64 B cross rep 1 cpus 1,2: one-way p50 5.77 us  p99 6.01 us  p99.99 8.50 us  max 10.44 us  (3776 MHz, 2.00 syscalls/RTT)
+[32/330] tcp/na 16384 B samecpu rep 1 cpus 1,1: one-way p50 4.52 us  p99 5.04 us  p99.99 7.43 us  max 9.17 us  (3776 MHz, 2.00 syscalls/RTT)
+[33/330] shm/futex 4096 B samecpu rep 1 cpus 1,1: one-way p50 1.46 us  p99 1.81 us  p99.99 3.47 us  max 6.12 us  (3776 MHz, 1.06 syscalls/RTT)
+[34/330] shm/futex 65536 B smt rep 1 cpus 1,25: one-way p50 5.21 us  p99 5.34 us  p99.99 8.94 us  max 9.77 us  (3776 MHz, 2.00 syscalls/RTT)
+[35/330] uds/na 16384 B smt rep 1 cpus 1,25: one-way p50 5.24 us  p99 5.50 us  p99.99 8.02 us  max 10.33 us  (3776 MHz, 2.00 syscalls/RTT)
+[36/330] shm/busypoll 64 B cross rep 1 cpus 1,2: one-way p50 0.16 us  p99 0.23 us  p99.99 0.27 us  max 2.54 us  (3776 MHz, 0.00 syscalls/RTT)
+[37/330] shm/futex 4096 B smt rep 1 cpus 1,25: one-way p50 2.51 us  p99 2.57 us  p99.99 4.79 us  max 6.23 us  (3776 MHz, 2.00 syscalls/RTT)
+[38/330] uds/na 65536 B samecpu rep 1 cpus 1,1: one-way p50 7.95 us  p99 8.95 us  p99.99 12.26 us  max 16.02 us  (3776 MHz, 2.00 syscalls/RTT)
+[39/330] shm/busypoll 64 B smt rep 1 cpus 1,25: one-way p50 0.03 us  p99 0.04 us  p99.99 0.05 us  max 1.79 us  (3776 MHz, 0.00 syscalls/RTT)
+[40/330] uds/na 65536 B cross rep 1 cpus 1,2: one-way p50 14.60 us  p99 15.02 us  p99.99 18.55 us  max 27.11 us  (3776 MHz, 2.00 syscalls/RTT)
+[41/330] uds/na 4096 B cross rep 1 cpus 1,2: one-way p50 6.03 us  p99 6.49 us  p99.99 8.53 us  max 10.36 us  (3776 MHz, 2.00 syscalls/RTT)
+[42/330] shm/busypoll 4096 B cross rep 1 cpus 1,2: one-way p50 0.92 us  p99 1.04 us  p99.99 2.89 us  max 5.89 us  (3776 MHz, 0.00 syscalls/RTT)
+[43/330] tcp/na 65536 B cross rep 1 cpus 1,2: one-way p50 17.84 us  p99 18.34 us  p99.99 21.63 us  max 26.23 us  (3776 MHz, 2.00 syscalls/RTT)
+[44/330] shm/busypoll 16384 B smt rep 1 cpus 1,25: one-way p50 0.87 us  p99 1.02 us  p99.99 2.89 us  max 5.83 us  (3776 MHz, 0.00 syscalls/RTT)
+[45/330] tcp/na 64 B smt rep 1 cpus 1,25: one-way p50 5.34 us  p99 5.47 us  p99.99 8.50 us  max 12.10 us  (3776 MHz, 2.00 syscalls/RTT)
+[46/330] uds/na 1024 B smt rep 1 cpus 1,25: one-way p50 2.87 us  p99 3.49 us  p99.99 5.65 us  max 7.42 us  (3776 MHz, 2.00 syscalls/RTT)
+[47/330] shm/futex 64 B samecpu rep 1 cpus 1,1: one-way p50 1.27 us  p99 1.62 us  p99.99 3.59 us  max 5.75 us  (3776 MHz, 1.08 syscalls/RTT)
+[48/330] uds/na 256 B smt rep 1 cpus 1,25: one-way p50 2.67 us  p99 2.77 us  p99.99 5.78 us  max 13.72 us  (3776 MHz, 2.00 syscalls/RTT)
+[49/330] shm/futex 1024 B smt rep 1 cpus 1,25: one-way p50 2.40 us  p99 2.47 us  p99.99 4.57 us  max 10.49 us  (3776 MHz, 2.00 syscalls/RTT)
+[50/330] tcp/na 65536 B samecpu rep 1 cpus 1,1: one-way p50 9.85 us  p99 10.32 us  p99.99 14.07 us  max 28.67 us  (3776 MHz, 2.00 syscalls/RTT)
+[51/330] tcp/na 256 B smt rep 1 cpus 1,25: one-way p50 5.31 us  p99 5.56 us  p99.99 7.86 us  max 13.65 us  (3776 MHz, 2.00 syscalls/RTT)
+[52/330] uds/na 4096 B smt rep 1 cpus 1,25: one-way p50 4.48 us  p99 4.60 us  p99.99 6.92 us  max 10.48 us  (3776 MHz, 2.00 syscalls/RTT)
+[53/330] tcp/na 65536 B smt rep 1 cpus 1,25: one-way p50 10.84 us  p99 12.11 us  p99.99 15.03 us  max 27.93 us  (3776 MHz, 2.00 syscalls/RTT)
+[54/330] shm/futex 64 B smt rep 1 cpus 1,25: one-way p50 2.35 us  p99 2.42 us  p99.99 5.14 us  max 9.99 us  (3776 MHz, 2.00 syscalls/RTT)
+[55/330] shm/futex 256 B smt rep 1 cpus 1,25: one-way p50 2.36 us  p99 2.42 us  p99.99 4.52 us  max 6.60 us  (3776 MHz, 2.00 syscalls/RTT)
+[56/330] shm/futex 1024 B cross rep 1 cpus 1,2: one-way p50 3.06 us  p99 3.23 us  p99.99 5.72 us  max 8.72 us  (3776 MHz, 2.00 syscalls/RTT)
+[57/330] shm/futex 16384 B smt rep 1 cpus 1,25: one-way p50 2.98 us  p99 3.07 us  p99.99 5.39 us  max 8.12 us  (3776 MHz, 2.00 syscalls/RTT)
+[58/330] shm/futex 256 B samecpu rep 1 cpus 1,1: one-way p50 1.29 us  p99 1.65 us  p99.99 3.49 us  max 6.46 us  (3776 MHz, 1.07 syscalls/RTT)
+[59/330] shm/busypoll 65536 B cross rep 1 cpus 1,2: one-way p50 10.17 us  p99 10.34 us  p99.99 14.31 us  max 45.38 us  (3776 MHz, 0.00 syscalls/RTT)
+[60/330] shm/futex 16384 B cross rep 1 cpus 1,2: one-way p50 5.58 us  p99 5.77 us  p99.99 8.91 us  max 10.06 us  (3776 MHz, 2.00 syscalls/RTT)
+[61/330] uds/na 16384 B cross rep 1 cpus 1,2: one-way p50 7.60 us  p99 7.86 us  p99.99 11.24 us  max 18.66 us  (3776 MHz, 2.00 syscalls/RTT)
+[62/330] uds/na 64 B smt rep 1 cpus 1,25: one-way p50 2.67 us  p99 2.77 us  p99.99 5.32 us  max 7.20 us  (3776 MHz, 2.00 syscalls/RTT)
+[63/330] tcp/na 4096 B cross rep 1 cpus 1,2: one-way p50 6.54 us  p99 6.87 us  p99.99 9.52 us  max 15.16 us  (3776 MHz, 2.00 syscalls/RTT)
+[64/330] shm/futex 256 B cross rep 1 cpus 1,2: one-way p50 2.81 us  p99 2.94 us  p99.99 5.12 us  max 7.68 us  (3776 MHz, 2.00 syscalls/RTT)
+[65/330] tcp/na 1024 B cross rep 1 cpus 1,2: one-way p50 5.98 us  p99 6.24 us  p99.99 9.16 us  max 14.87 us  (3776 MHz, 2.00 syscalls/RTT)
+[66/330] uds/na 64 B cross rep 1 cpus 1,2: one-way p50 2.80 us  p99 3.12 us  p99.99 6.09 us  max 7.36 us  (3776 MHz, 2.00 syscalls/RTT)
+[67/330] shm/busypoll 256 B smt rep 2 cpus 1,25: one-way p50 0.04 us  p99 0.05 us  p99.99 0.05 us  max 0.07 us  (3776 MHz, 0.00 syscalls/RTT)
+[68/330] tcp/na 1024 B cross rep 2 cpus 1,2: one-way p50 5.96 us  p99 6.25 us  p99.99 8.28 us  max 13.15 us  (3776 MHz, 2.00 syscalls/RTT)
+[69/330] uds/na 65536 B smt rep 2 cpus 1,25: one-way p50 9.90 us  p99 10.14 us  p99.99 13.55 us  max 28.74 us  (3776 MHz, 2.00 syscalls/RTT)
+[70/330] uds/na 65536 B cross rep 2 cpus 1,2: one-way p50 14.68 us  p99 15.12 us  p99.99 18.44 us  max 30.84 us  (3776 MHz, 2.00 syscalls/RTT)
+[71/330] uds/na 4096 B cross rep 2 cpus 1,2: one-way p50 6.05 us  p99 6.53 us  p99.99 9.00 us  max 12.56 us  (3776 MHz, 2.00 syscalls/RTT)
+[72/330] tcp/na 1024 B smt rep 2 cpus 1,25: one-way p50 5.34 us  p99 5.64 us  p99.99 7.85 us  max 12.26 us  (3776 MHz, 2.00 syscalls/RTT)
+[73/330] tcp/na 16384 B samecpu rep 2 cpus 1,1: one-way p50 4.52 us  p99 5.04 us  p99.99 7.97 us  max 12.13 us  (3776 MHz, 2.00 syscalls/RTT)
+[74/330] shm/futex 65536 B samecpu rep 2 cpus 1,1: one-way p50 4.35 us  p99 4.65 us  p99.99 7.69 us  max 11.02 us  (3776 MHz, 1.00 syscalls/RTT)
+[75/330] shm/futex 256 B cross rep 2 cpus 1,2: one-way p50 2.82 us  p99 2.95 us  p99.99 5.13 us  max 8.69 us  (3776 MHz, 2.00 syscalls/RTT)
+[76/330] shm/futex 64 B samecpu rep 2 cpus 1,1: one-way p50 1.28 us  p99 1.64 us  p99.99 3.69 us  max 8.50 us  (3776 MHz, 1.09 syscalls/RTT)
+[77/330] tcp/na 4096 B samecpu rep 2 cpus 1,1: one-way p50 3.97 us  p99 4.46 us  p99.99 7.28 us  max 12.13 us  (3776 MHz, 2.00 syscalls/RTT)
+[78/330] tcp/na 4096 B cross rep 2 cpus 1,2: one-way p50 6.62 us  p99 7.05 us  p99.99 9.28 us  max 11.74 us  (3776 MHz, 2.00 syscalls/RTT)
+[79/330] tcp/na 64 B smt rep 2 cpus 1,25: one-way p50 5.34 us  p99 5.47 us  p99.99 8.02 us  max 11.75 us  (3776 MHz, 2.00 syscalls/RTT)
+[80/330] tcp/na 256 B cross rep 2 cpus 1,2: one-way p50 5.75 us  p99 6.00 us  p99.99 8.10 us  max 9.66 us  (3776 MHz, 2.00 syscalls/RTT)
+[81/330] tcp/na 65536 B cross rep 2 cpus 1,2: one-way p50 17.76 us  p99 18.30 us  p99.99 21.71 us  max 29.67 us  (3776 MHz, 2.00 syscalls/RTT)
+[82/330] shm/futex 1024 B cross rep 2 cpus 1,2: one-way p50 3.10 us  p99 3.26 us  p99.99 5.30 us  max 11.57 us  (3776 MHz, 2.00 syscalls/RTT)
+[83/330] tcp/na 16384 B smt rep 2 cpus 1,25: one-way p50 6.39 us  p99 6.55 us  p99.99 9.26 us  max 12.84 us  (3776 MHz, 2.00 syscalls/RTT)
+[84/330] uds/na 4096 B smt rep 2 cpus 1,25: one-way p50 4.49 us  p99 4.62 us  p99.99 7.08 us  max 8.11 us  (3776 MHz, 2.00 syscalls/RTT)
+[85/330] shm/busypoll 1024 B cross rep 2 cpus 1,2: one-way p50 0.46 us  p99 0.55 us  p99.99 0.81 us  max 5.24 us  (3776 MHz, 0.00 syscalls/RTT)
+[86/330] uds/na 1024 B cross rep 2 cpus 1,2: one-way p50 2.99 us  p99 4.59 us  p99.99 6.50 us  max 9.08 us  (3776 MHz, 2.00 syscalls/RTT)
+[87/330] uds/na 16384 B cross rep 2 cpus 1,2: one-way p50 7.58 us  p99 7.83 us  p99.99 10.96 us  max 13.05 us  (3776 MHz, 2.00 syscalls/RTT)
+[88/330] shm/futex 256 B smt rep 2 cpus 1,25: one-way p50 2.36 us  p99 2.42 us  p99.99 4.65 us  max 7.56 us  (3776 MHz, 2.00 syscalls/RTT)
+[89/330] uds/na 1024 B samecpu rep 2 cpus 1,1: one-way p50 2.44 us  p99 3.17 us  p99.99 5.79 us  max 11.36 us  (3776 MHz, 2.00 syscalls/RTT)
+[90/330] uds/na 256 B smt rep 2 cpus 1,25: one-way p50 2.68 us  p99 2.79 us  p99.99 5.51 us  max 7.31 us  (3776 MHz, 2.00 syscalls/RTT)
+[91/330] tcp/na 65536 B smt rep 2 cpus 1,25: one-way p50 10.86 us  p99 11.16 us  p99.99 14.98 us  max 26.75 us  (3776 MHz, 2.00 syscalls/RTT)
+[92/330] tcp/na 65536 B samecpu rep 2 cpus 1,1: one-way p50 9.87 us  p99 10.37 us  p99.99 14.52 us  max 24.00 us  (3776 MHz, 2.00 syscalls/RTT)
+[93/330] uds/na 64 B cross rep 2 cpus 1,2: one-way p50 2.89 us  p99 3.49 us  p99.99 6.24 us  max 10.28 us  (3776 MHz, 2.00 syscalls/RTT)
+[94/330] shm/futex 1024 B smt rep 2 cpus 1,25: one-way p50 2.40 us  p99 2.47 us  p99.99 4.62 us  max 6.52 us  (3776 MHz, 2.00 syscalls/RTT)
+[95/330] tcp/na 4096 B smt rep 2 cpus 1,25: one-way p50 5.67 us  p99 6.20 us  p99.99 8.71 us  max 10.40 us  (3776 MHz, 2.00 syscalls/RTT)
+[96/330] shm/busypoll 64 B smt rep 2 cpus 1,25: one-way p50 0.03 us  p99 0.04 us  p99.99 0.05 us  max 2.18 us  (3776 MHz, 0.00 syscalls/RTT)
+[97/330] shm/futex 64 B smt rep 2 cpus 1,25: one-way p50 2.35 us  p99 2.41 us  p99.99 4.75 us  max 6.83 us  (3776 MHz, 2.00 syscalls/RTT)
+[98/330] shm/busypoll 16384 B smt rep 2 cpus 1,25: one-way p50 0.72 us  p99 0.78 us  p99.99 2.63 us  max 5.29 us  (3776 MHz, 0.00 syscalls/RTT)
+[99/330] shm/busypoll 65536 B cross rep 2 cpus 1,2: one-way p50 10.22 us  p99 10.39 us  p99.99 14.11 us  max 36.29 us  (3776 MHz, 0.00 syscalls/RTT)
+[100/330] shm/futex 16384 B smt rep 2 cpus 1,25: one-way p50 2.99 us  p99 3.08 us  p99.99 5.50 us  max 7.62 us  (3776 MHz, 2.00 syscalls/RTT)
+[101/330] uds/na 65536 B samecpu rep 2 cpus 1,1: one-way p50 7.87 us  p99 8.76 us  p99.99 11.58 us  max 14.29 us  (3776 MHz, 2.00 syscalls/RTT)
+[102/330] uds/na 256 B cross rep 2 cpus 1,2: one-way p50 2.91 us  p99 4.47 us  p99.99 6.30 us  max 7.66 us  (3776 MHz, 2.00 syscalls/RTT)
+[103/330] shm/busypoll 16384 B cross rep 2 cpus 1,2: one-way p50 3.25 us  p99 3.34 us  p99.99 5.70 us  max 13.95 us  (3776 MHz, 0.00 syscalls/RTT)
+[104/330] shm/busypoll 256 B cross rep 2 cpus 1,2: one-way p50 0.25 us  p99 0.33 us  p99.99 0.41 us  max 3.67 us  (3776 MHz, 0.00 syscalls/RTT)
+[105/330] uds/na 64 B samecpu rep 2 cpus 1,1: one-way p50 2.31 us  p99 3.02 us  p99.99 5.47 us  max 7.36 us  (3776 MHz, 2.00 syscalls/RTT)
+[106/330] shm/futex 16384 B cross rep 2 cpus 1,2: one-way p50 5.55 us  p99 5.73 us  p99.99 9.02 us  max 15.07 us  (3776 MHz, 2.00 syscalls/RTT)
+[107/330] shm/futex 4096 B samecpu rep 2 cpus 1,1: one-way p50 1.47 us  p99 1.81 us  p99.99 3.51 us  max 6.54 us  (3776 MHz, 1.06 syscalls/RTT)
+[108/330] shm/futex 65536 B smt rep 2 cpus 1,25: one-way p50 5.27 us  p99 5.40 us  p99.99 8.93 us  max 12.21 us  (3776 MHz, 2.00 syscalls/RTT)
+[109/330] tcp/na 64 B samecpu rep 2 cpus 1,1: one-way p50 3.71 us  p99 4.20 us  p99.99 6.99 us  max 10.79 us  (3776 MHz, 2.00 syscalls/RTT)
+[110/330] shm/futex 256 B samecpu rep 2 cpus 1,1: one-way p50 1.30 us  p99 1.65 us  p99.99 3.42 us  max 6.84 us  (3776 MHz, 1.08 syscalls/RTT)
+[111/330] uds/na 64 B smt rep 2 cpus 1,25: one-way p50 2.67 us  p99 2.77 us  p99.99 5.33 us  max 8.16 us  (3776 MHz, 2.00 syscalls/RTT)
+[112/330] shm/busypoll 65536 B smt rep 2 cpus 1,25: one-way p50 3.15 us  p99 3.24 us  p99.99 5.49 us  max 11.79 us  (3776 MHz, 0.00 syscalls/RTT)
+[113/330] shm/busypoll 4096 B cross rep 2 cpus 1,2: one-way p50 0.92 us  p99 1.03 us  p99.99 2.94 us  max 5.47 us  (3776 MHz, 0.00 syscalls/RTT)
+[114/330] shm/busypoll 4096 B smt rep 2 cpus 1,25: one-way p50 0.14 us  p99 0.16 us  p99.99 0.18 us  max 2.69 us  (3776 MHz, 0.00 syscalls/RTT)
+[115/330] tcp/na 16384 B cross rep 2 cpus 1,2: one-way p50 8.63 us  p99 8.88 us  p99.99 11.74 us  max 18.61 us  (3776 MHz, 2.00 syscalls/RTT)
+[116/330] tcp/na 256 B smt rep 2 cpus 1,25: one-way p50 5.32 us  p99 5.57 us  p99.99 7.84 us  max 10.93 us  (3776 MHz, 2.00 syscalls/RTT)
+[117/330] uds/na 16384 B smt rep 2 cpus 1,25: one-way p50 5.23 us  p99 5.45 us  p99.99 8.27 us  max 9.13 us  (3776 MHz, 2.00 syscalls/RTT)
+[118/330] shm/futex 64 B cross rep 2 cpus 1,2: one-way p50 2.77 us  p99 2.89 us  p99.99 5.26 us  max 8.93 us  (3776 MHz, 2.00 syscalls/RTT)
+[119/330] shm/futex 4096 B cross rep 2 cpus 1,2: one-way p50 3.55 us  p99 3.73 us  p99.99 5.89 us  max 8.00 us  (3776 MHz, 2.00 syscalls/RTT)
+[120/330] shm/futex 4096 B smt rep 2 cpus 1,25: one-way p50 2.53 us  p99 2.59 us  p99.99 4.85 us  max 7.44 us  (3776 MHz, 2.00 syscalls/RTT)
+[121/330] shm/futex 1024 B samecpu rep 2 cpus 1,1: one-way p50 1.33 us  p99 1.68 us  p99.99 3.43 us  max 6.04 us  (3776 MHz, 1.08 syscalls/RTT)
+[122/330] shm/futex 65536 B cross rep 2 cpus 1,2: one-way p50 12.62 us  p99 12.99 us  p99.99 16.50 us  max 43.74 us  (3776 MHz, 2.00 syscalls/RTT)
+[123/330] uds/na 1024 B smt rep 2 cpus 1,25: one-way p50 2.80 us  p99 3.56 us  p99.99 5.63 us  max 9.77 us  (3776 MHz, 2.00 syscalls/RTT)
+[124/330] shm/busypoll 1024 B smt rep 2 cpus 1,25: one-way p50 0.06 us  p99 0.08 us  p99.99 0.08 us  max 2.83 us  (3776 MHz, 0.00 syscalls/RTT)
+[125/330] shm/futex 16384 B samecpu rep 2 cpus 1,1: one-way p50 2.02 us  p99 2.34 us  p99.99 4.50 us  max 6.76 us  (3776 MHz, 1.08 syscalls/RTT)
+[126/330] uds/na 256 B samecpu rep 2 cpus 1,1: one-way p50 2.33 us  p99 3.06 us  p99.99 5.45 us  max 8.28 us  (3776 MHz, 2.00 syscalls/RTT)
+[127/330] uds/na 16384 B samecpu rep 2 cpus 1,1: one-way p50 3.48 us  p99 4.24 us  p99.99 7.38 us  max 20.31 us  (3776 MHz, 2.00 syscalls/RTT)
+[128/330] shm/busypoll 64 B cross rep 2 cpus 1,2: one-way p50 0.17 us  p99 0.24 us  p99.99 0.29 us  max 2.59 us  (3776 MHz, 0.00 syscalls/RTT)
+[129/330] uds/na 4096 B samecpu rep 2 cpus 1,1: one-way p50 2.78 us  p99 3.55 us  p99.99 6.32 us  max 8.02 us  (3776 MHz, 2.00 syscalls/RTT)
+[130/330] tcp/na 256 B samecpu rep 2 cpus 1,1: one-way p50 3.67 us  p99 4.09 us  p99.99 7.15 us  max 12.68 us  (3776 MHz, 2.00 syscalls/RTT)
+[131/330] tcp/na 1024 B samecpu rep 2 cpus 1,1: one-way p50 3.69 us  p99 4.10 us  p99.99 6.87 us  max 8.89 us  (3776 MHz, 2.00 syscalls/RTT)
+[132/330] tcp/na 64 B cross rep 2 cpus 1,2: one-way p50 5.85 us  p99 6.09 us  p99.99 8.76 us  max 11.87 us  (3776 MHz, 2.00 syscalls/RTT)
+[133/330] tcp/na 64 B smt rep 3 cpus 1,25: one-way p50 5.33 us  p99 5.48 us  p99.99 8.10 us  max 12.37 us  (3776 MHz, 2.00 syscalls/RTT)
+[134/330] shm/busypoll 16384 B smt rep 3 cpus 1,25: one-way p50 0.71 us  p99 0.78 us  p99.99 2.43 us  max 5.32 us  (3776 MHz, 0.00 syscalls/RTT)
+[135/330] shm/busypoll 256 B cross rep 3 cpus 1,2: one-way p50 0.24 us  p99 0.32 us  p99.99 0.40 us  max 2.68 us  (3776 MHz, 0.00 syscalls/RTT)
+[136/330] tcp/na 256 B smt rep 3 cpus 1,25: one-way p50 5.32 us  p99 5.57 us  p99.99 7.73 us  max 12.32 us  (3776 MHz, 2.00 syscalls/RTT)
+[137/330] tcp/na 16384 B smt rep 3 cpus 1,25: one-way p50 6.40 us  p99 6.55 us  p99.99 8.95 us  max 12.57 us  (3776 MHz, 2.00 syscalls/RTT)
+[138/330] tcp/na 4096 B samecpu rep 3 cpus 1,1: one-way p50 3.98 us  p99 4.48 us  p99.99 7.40 us  max 12.98 us  (3776 MHz, 2.00 syscalls/RTT)
+[139/330] shm/busypoll 1024 B cross rep 3 cpus 1,2: one-way p50 0.46 us  p99 0.56 us  p99.99 0.82 us  max 4.94 us  (3776 MHz, 0.00 syscalls/RTT)
+[140/330] tcp/na 1024 B samecpu rep 3 cpus 1,1: one-way p50 3.69 us  p99 4.20 us  p99.99 7.08 us  max 8.13 us  (3776 MHz, 2.00 syscalls/RTT)
+[141/330] shm/busypoll 1024 B smt rep 3 cpus 1,25: one-way p50 0.07 us  p99 0.08 us  p99.99 0.09 us  max 2.49 us  (3776 MHz, 0.00 syscalls/RTT)
+[142/330] shm/busypoll 4096 B smt rep 3 cpus 1,25: one-way p50 0.14 us  p99 0.16 us  p99.99 0.18 us  max 2.29 us  (3776 MHz, 0.00 syscalls/RTT)
+[143/330] shm/futex 16384 B cross rep 3 cpus 1,2: one-way p50 5.59 us  p99 5.77 us  p99.99 8.49 us  max 10.40 us  (3776 MHz, 2.00 syscalls/RTT)
+[144/330] shm/futex 64 B smt rep 3 cpus 1,25: one-way p50 2.35 us  p99 2.42 us  p99.99 4.67 us  max 10.13 us  (3776 MHz, 2.00 syscalls/RTT)
+[145/330] tcp/na 256 B samecpu rep 3 cpus 1,1: one-way p50 3.65 us  p99 4.16 us  p99.99 7.02 us  max 8.65 us  (3776 MHz, 2.00 syscalls/RTT)
+[146/330] shm/futex 64 B cross rep 3 cpus 1,2: one-way p50 2.77 us  p99 2.90 us  p99.99 4.96 us  max 7.00 us  (3776 MHz, 2.00 syscalls/RTT)
+[147/330] shm/futex 65536 B smt rep 3 cpus 1,25: one-way p50 5.28 us  p99 5.40 us  p99.99 8.73 us  max 12.49 us  (3776 MHz, 2.00 syscalls/RTT)
+[148/330] shm/busypoll 64 B cross rep 3 cpus 1,2: one-way p50 0.16 us  p99 0.23 us  p99.99 0.27 us  max 2.44 us  (3776 MHz, 0.00 syscalls/RTT)
+[149/330] tcp/na 65536 B smt rep 3 cpus 1,25: one-way p50 10.81 us  p99 12.10 us  p99.99 15.44 us  max 29.22 us  (3776 MHz, 2.00 syscalls/RTT)
+[150/330] uds/na 256 B samecpu rep 3 cpus 1,1: one-way p50 2.33 us  p99 3.05 us  p99.99 6.07 us  max 12.87 us  (3776 MHz, 2.00 syscalls/RTT)
+[151/330] uds/na 16384 B cross rep 3 cpus 1,2: one-way p50 7.66 us  p99 7.94 us  p99.99 11.26 us  max 18.36 us  (3776 MHz, 2.00 syscalls/RTT)
+[152/330] tcp/na 4096 B cross rep 3 cpus 1,2: one-way p50 6.64 us  p99 7.06 us  p99.99 9.19 us  max 10.69 us  (3776 MHz, 2.00 syscalls/RTT)
+[153/330] tcp/na 64 B cross rep 3 cpus 1,2: one-way p50 5.75 us  p99 6.00 us  p99.99 9.27 us  max 13.95 us  (3776 MHz, 2.00 syscalls/RTT)
+[154/330] uds/na 64 B smt rep 3 cpus 1,25: one-way p50 2.68 us  p99 2.78 us  p99.99 5.19 us  max 7.59 us  (3776 MHz, 2.00 syscalls/RTT)
+[155/330] tcp/na 1024 B cross rep 3 cpus 1,2: one-way p50 6.05 us  p99 6.35 us  p99.99 8.48 us  max 15.65 us  (3776 MHz, 2.00 syscalls/RTT)
+[156/330] shm/futex 1024 B samecpu rep 3 cpus 1,1: one-way p50 1.34 us  p99 1.69 us  p99.99 3.58 us  max 6.06 us  (3776 MHz, 1.08 syscalls/RTT)
+[157/330] shm/futex 1024 B cross rep 3 cpus 1,2: one-way p50 3.13 us  p99 3.28 us  p99.99 5.36 us  max 11.33 us  (3776 MHz, 2.00 syscalls/RTT)
+[158/330] uds/na 4096 B cross rep 3 cpus 1,2: one-way p50 5.96 us  p99 6.47 us  p99.99 8.84 us  max 11.46 us  (3776 MHz, 2.00 syscalls/RTT)
+[159/330] uds/na 65536 B samecpu rep 3 cpus 1,1: one-way p50 7.90 us  p99 8.92 us  p99.99 11.83 us  max 14.52 us  (3776 MHz, 2.00 syscalls/RTT)
+[160/330] shm/futex 4096 B samecpu rep 3 cpus 1,1: one-way p50 1.47 us  p99 1.82 us  p99.99 3.80 us  max 6.75 us  (3776 MHz, 1.07 syscalls/RTT)
+[161/330] uds/na 65536 B smt rep 3 cpus 1,25: one-way p50 9.90 us  p99 10.08 us  p99.99 13.51 us  max 26.20 us  (3776 MHz, 2.00 syscalls/RTT)
+[162/330] tcp/na 1024 B smt rep 3 cpus 1,25: one-way p50 5.33 us  p99 5.65 us  p99.99 7.84 us  max 11.73 us  (3776 MHz, 2.00 syscalls/RTT)
+[163/330] tcp/na 65536 B cross rep 3 cpus 1,2: one-way p50 17.76 us  p99 18.26 us  p99.99 21.94 us  max 34.10 us  (3776 MHz, 2.00 syscalls/RTT)
+[164/330] tcp/na 16384 B cross rep 3 cpus 1,2: one-way p50 8.62 us  p99 8.89 us  p99.99 12.19 us  max 18.08 us  (3776 MHz, 2.00 syscalls/RTT)
+[165/330] shm/busypoll 256 B smt rep 3 cpus 1,25: one-way p50 0.04 us  p99 0.05 us  p99.99 0.05 us  max 1.97 us  (3776 MHz, 0.00 syscalls/RTT)
+[166/330] tcp/na 64 B samecpu rep 3 cpus 1,1: one-way p50 3.64 us  p99 4.14 us  p99.99 6.99 us  max 9.08 us  (3776 MHz, 2.00 syscalls/RTT)
+[167/330] tcp/na 256 B cross rep 3 cpus 1,2: one-way p50 5.74 us  p99 6.00 us  p99.99 8.29 us  max 15.39 us  (3776 MHz, 2.00 syscalls/RTT)
+[168/330] uds/na 1024 B cross rep 3 cpus 1,2: one-way p50 2.93 us  p99 4.48 us  p99.99 6.38 us  max 8.04 us  (3776 MHz, 2.00 syscalls/RTT)
+[169/330] uds/na 1024 B samecpu rep 3 cpus 1,1: one-way p50 2.37 us  p99 3.19 us  p99.99 5.79 us  max 12.66 us  (3776 MHz, 2.00 syscalls/RTT)
+[170/330] tcp/na 65536 B samecpu rep 3 cpus 1,1: one-way p50 9.87 us  p99 10.34 us  p99.99 14.22 us  max 31.06 us  (3776 MHz, 2.00 syscalls/RTT)
+[171/330] uds/na 1024 B smt rep 3 cpus 1,25: one-way p50 2.89 us  p99 3.52 us  p99.99 5.62 us  max 8.35 us  (3776 MHz, 2.00 syscalls/RTT)
+[172/330] uds/na 65536 B cross rep 3 cpus 1,2: one-way p50 14.55 us  p99 15.00 us  p99.99 18.49 us  max 30.39 us  (3776 MHz, 2.00 syscalls/RTT)
+[173/330] shm/futex 65536 B cross rep 3 cpus 1,2: one-way p50 12.51 us  p99 12.84 us  p99.99 16.43 us  max 41.70 us  (3776 MHz, 2.00 syscalls/RTT)
+[174/330] shm/futex 65536 B samecpu rep 3 cpus 1,1: one-way p50 4.47 us  p99 4.76 us  p99.99 7.82 us  max 14.62 us  (3776 MHz, 1.00 syscalls/RTT)
+[175/330] shm/futex 256 B smt rep 3 cpus 1,25: one-way p50 2.36 us  p99 2.42 us  p99.99 4.56 us  max 9.83 us  (3776 MHz, 2.00 syscalls/RTT)
+[176/330] shm/busypoll 65536 B smt rep 3 cpus 1,25: one-way p50 3.15 us  p99 3.22 us  p99.99 5.63 us  max 12.12 us  (3776 MHz, 0.00 syscalls/RTT)
+[177/330] shm/futex 16384 B samecpu rep 3 cpus 1,1: one-way p50 2.02 us  p99 2.34 us  p99.99 4.49 us  max 8.93 us  (3776 MHz, 1.10 syscalls/RTT)
+[178/330] shm/futex 256 B samecpu rep 3 cpus 1,1: one-way p50 1.29 us  p99 1.64 us  p99.99 3.49 us  max 6.26 us  (3776 MHz, 1.08 syscalls/RTT)
+[179/330] tcp/na 4096 B smt rep 3 cpus 1,25: one-way p50 5.68 us  p99 6.21 us  p99.99 8.64 us  max 13.61 us  (3776 MHz, 2.00 syscalls/RTT)
+[180/330] shm/futex 4096 B cross rep 3 cpus 1,2: one-way p50 3.53 us  p99 3.70 us  p99.99 5.83 us  max 9.83 us  (3776 MHz, 2.00 syscalls/RTT)
+[181/330] shm/busypoll 64 B smt rep 3 cpus 1,25: one-way p50 0.04 us  p99 0.04 us  p99.99 0.05 us  max 2.04 us  (3776 MHz, 0.00 syscalls/RTT)
+[182/330] uds/na 16384 B samecpu rep 3 cpus 1,1: one-way p50 3.50 us  p99 4.25 us  p99.99 7.04 us  max 9.97 us  (3776 MHz, 2.00 syscalls/RTT)
+[183/330] shm/futex 16384 B smt rep 3 cpus 1,25: one-way p50 2.99 us  p99 3.07 us  p99.99 6.51 us  max 7.80 us  (3776 MHz, 2.00 syscalls/RTT)
+[184/330] uds/na 4096 B smt rep 3 cpus 1,25: one-way p50 4.49 us  p99 4.61 us  p99.99 7.28 us  max 13.49 us  (3776 MHz, 2.00 syscalls/RTT)
+[185/330] shm/busypoll 4096 B cross rep 3 cpus 1,2: one-way p50 0.92 us  p99 1.04 us  p99.99 2.78 us  max 5.46 us  (3776 MHz, 0.00 syscalls/RTT)
+[186/330] shm/futex 256 B cross rep 3 cpus 1,2: one-way p50 2.82 us  p99 2.94 us  p99.99 5.09 us  max 6.28 us  (3776 MHz, 2.00 syscalls/RTT)
+[187/330] shm/busypoll 65536 B cross rep 3 cpus 1,2: one-way p50 10.20 us  p99 10.37 us  p99.99 14.33 us  max 36.38 us  (3776 MHz, 0.00 syscalls/RTT)
+[188/330] shm/futex 1024 B smt rep 3 cpus 1,25: one-way p50 2.40 us  p99 2.47 us  p99.99 4.99 us  max 10.12 us  (3776 MHz, 2.00 syscalls/RTT)
+[189/330] uds/na 16384 B smt rep 3 cpus 1,25: one-way p50 5.24 us  p99 5.50 us  p99.99 7.99 us  max 9.04 us  (3776 MHz, 2.00 syscalls/RTT)
+[190/330] shm/futex 64 B samecpu rep 3 cpus 1,1: one-way p50 1.28 us  p99 1.62 us  p99.99 3.36 us  max 6.32 us  (3776 MHz, 1.08 syscalls/RTT)
+[191/330] uds/na 64 B cross rep 3 cpus 1,2: one-way p50 2.80 us  p99 3.18 us  p99.99 5.98 us  max 7.66 us  (3776 MHz, 2.00 syscalls/RTT)
+[192/330] tcp/na 16384 B samecpu rep 3 cpus 1,1: one-way p50 4.51 us  p99 5.03 us  p99.99 7.81 us  max 9.73 us  (3776 MHz, 2.00 syscalls/RTT)
+[193/330] shm/futex 4096 B smt rep 3 cpus 1,25: one-way p50 2.53 us  p99 2.59 us  p99.99 4.83 us  max 7.07 us  (3776 MHz, 2.00 syscalls/RTT)
+[194/330] uds/na 64 B samecpu rep 3 cpus 1,1: one-way p50 2.33 us  p99 3.05 us  p99.99 5.19 us  max 8.41 us  (3776 MHz, 2.00 syscalls/RTT)
+[195/330] shm/busypoll 16384 B cross rep 3 cpus 1,2: one-way p50 3.25 us  p99 3.33 us  p99.99 5.60 us  max 12.34 us  (3776 MHz, 0.00 syscalls/RTT)
+[196/330] uds/na 256 B cross rep 3 cpus 1,2: one-way p50 2.88 us  p99 4.36 us  p99.99 6.50 us  max 10.37 us  (3776 MHz, 2.00 syscalls/RTT)
+[197/330] uds/na 4096 B samecpu rep 3 cpus 1,1: one-way p50 2.75 us  p99 3.50 us  p99.99 6.61 us  max 14.56 us  (3776 MHz, 2.00 syscalls/RTT)
+[198/330] uds/na 256 B smt rep 3 cpus 1,25: one-way p50 2.67 us  p99 2.79 us  p99.99 5.24 us  max 8.77 us  (3776 MHz, 2.00 syscalls/RTT)
+[199/330] tcp/na 64 B smt rep 4 cpus 1,25: one-way p50 5.33 us  p99 5.46 us  p99.99 8.50 us  max 12.93 us  (3776 MHz, 2.00 syscalls/RTT)
+[200/330] shm/busypoll 1024 B cross rep 4 cpus 1,2: one-way p50 0.46 us  p99 0.55 us  p99.99 0.68 us  max 4.71 us  (3776 MHz, 0.00 syscalls/RTT)
+[201/330] shm/futex 4096 B smt rep 4 cpus 1,25: one-way p50 2.52 us  p99 2.58 us  p99.99 5.06 us  max 9.27 us  (3776 MHz, 2.00 syscalls/RTT)
+[202/330] shm/busypoll 16384 B cross rep 4 cpus 1,2: one-way p50 3.26 us  p99 3.34 us  p99.99 5.60 us  max 7.89 us  (3776 MHz, 0.00 syscalls/RTT)
+[203/330] uds/na 65536 B samecpu rep 4 cpus 1,1: one-way p50 7.84 us  p99 8.85 us  p99.99 12.01 us  max 15.23 us  (3776 MHz, 2.00 syscalls/RTT)
+[204/330] tcp/na 4096 B samecpu rep 4 cpus 1,1: one-way p50 3.98 us  p99 4.48 us  p99.99 7.27 us  max 14.13 us  (3776 MHz, 2.00 syscalls/RTT)
+[205/330] shm/futex 1024 B smt rep 4 cpus 1,25: one-way p50 2.40 us  p99 2.47 us  p99.99 4.53 us  max 11.46 us  (3776 MHz, 2.00 syscalls/RTT)
+[206/330] uds/na 64 B samecpu rep 4 cpus 1,1: one-way p50 2.31 us  p99 3.03 us  p99.99 5.47 us  max 6.93 us  (3776 MHz, 2.00 syscalls/RTT)
+[207/330] shm/futex 16384 B cross rep 4 cpus 1,2: one-way p50 5.55 us  p99 5.73 us  p99.99 8.95 us  max 11.64 us  (3776 MHz, 2.00 syscalls/RTT)
+[208/330] shm/busypoll 4096 B smt rep 4 cpus 1,25: one-way p50 0.14 us  p99 0.16 us  p99.99 0.18 us  max 2.34 us  (3776 MHz, 0.00 syscalls/RTT)
+[209/330] tcp/na 64 B cross rep 4 cpus 1,2: one-way p50 5.72 us  p99 5.96 us  p99.99 8.18 us  max 9.86 us  (3776 MHz, 2.00 syscalls/RTT)
+[210/330] shm/busypoll 65536 B smt rep 4 cpus 1,25: one-way p50 3.11 us  p99 3.19 us  p99.99 5.36 us  max 7.97 us  (3776 MHz, 0.00 syscalls/RTT)
+[211/330] shm/futex 1024 B cross rep 4 cpus 1,2: one-way p50 3.03 us  p99 3.19 us  p99.99 5.56 us  max 7.96 us  (3776 MHz, 2.00 syscalls/RTT)
+[212/330] tcp/na 1024 B samecpu rep 4 cpus 1,1: one-way p50 3.69 us  p99 4.19 us  p99.99 7.02 us  max 9.47 us  (3776 MHz, 2.00 syscalls/RTT)
+[213/330] tcp/na 4096 B cross rep 4 cpus 1,2: one-way p50 6.58 us  p99 6.94 us  p99.99 9.30 us  max 12.16 us  (3776 MHz, 2.00 syscalls/RTT)
+[214/330] uds/na 4096 B cross rep 4 cpus 1,2: one-way p50 5.84 us  p99 6.31 us  p99.99 9.34 us  max 18.06 us  (3776 MHz, 2.00 syscalls/RTT)
+[215/330] uds/na 256 B samecpu rep 4 cpus 1,1: one-way p50 2.34 us  p99 3.07 us  p99.99 5.76 us  max 9.87 us  (3776 MHz, 2.00 syscalls/RTT)
+[216/330] tcp/na 16384 B smt rep 4 cpus 1,25: one-way p50 6.38 us  p99 6.54 us  p99.99 8.90 us  max 10.55 us  (3776 MHz, 2.00 syscalls/RTT)
+[217/330] shm/futex 64 B cross rep 4 cpus 1,2: one-way p50 2.79 us  p99 2.93 us  p99.99 4.89 us  max 9.31 us  (3776 MHz, 2.00 syscalls/RTT)
+[218/330] tcp/na 16384 B cross rep 4 cpus 1,2: one-way p50 8.56 us  p99 8.81 us  p99.99 11.85 us  max 22.59 us  (3776 MHz, 2.00 syscalls/RTT)
+[219/330] uds/na 16384 B smt rep 4 cpus 1,25: one-way p50 5.24 us  p99 5.46 us  p99.99 8.30 us  max 8.99 us  (3776 MHz, 2.00 syscalls/RTT)
+[220/330] shm/futex 256 B smt rep 4 cpus 1,25: one-way p50 2.36 us  p99 2.42 us  p99.99 4.67 us  max 7.10 us  (3776 MHz, 2.00 syscalls/RTT)
+[221/330] tcp/na 16384 B samecpu rep 4 cpus 1,1: one-way p50 4.53 us  p99 5.05 us  p99.99 7.95 us  max 9.59 us  (3776 MHz, 2.00 syscalls/RTT)
+[222/330] shm/futex 4096 B samecpu rep 4 cpus 1,1: one-way p50 1.45 us  p99 1.80 us  p99.99 3.75 us  max 11.27 us  (3776 MHz, 1.06 syscalls/RTT)
+[223/330] shm/busypoll 256 B cross rep 4 cpus 1,2: one-way p50 0.23 us  p99 0.31 us  p99.99 0.39 us  max 2.97 us  (3776 MHz, 0.00 syscalls/RTT)
+[224/330] uds/na 65536 B cross rep 4 cpus 1,2: one-way p50 14.53 us  p99 14.94 us  p99.99 18.22 us  max 31.38 us  (3776 MHz, 2.00 syscalls/RTT)
+[225/330] shm/busypoll 65536 B cross rep 4 cpus 1,2: one-way p50 10.16 us  p99 10.33 us  p99.99 14.29 us  max 33.76 us  (3776 MHz, 0.00 syscalls/RTT)
+[226/330] uds/na 1024 B cross rep 4 cpus 1,2: one-way p50 3.00 us  p99 4.68 us  p99.99 6.89 us  max 11.79 us  (3776 MHz, 2.00 syscalls/RTT)
+[227/330] tcp/na 64 B samecpu rep 4 cpus 1,1: one-way p50 3.66 us  p99 4.16 us  p99.99 6.94 us  max 8.35 us  (3776 MHz, 2.00 syscalls/RTT)
+[228/330] tcp/na 1024 B smt rep 4 cpus 1,25: one-way p50 5.33 us  p99 5.65 us  p99.99 7.98 us  max 9.05 us  (3776 MHz, 2.00 syscalls/RTT)
+[229/330] shm/busypoll 256 B smt rep 4 cpus 1,25: one-way p50 0.04 us  p99 0.05 us  p99.99 0.05 us  max 2.55 us  (3776 MHz, 0.00 syscalls/RTT)
+[230/330] uds/na 64 B smt rep 4 cpus 1,25: one-way p50 2.78 us  p99 3.52 us  p99.99 5.32 us  max 7.62 us  (3776 MHz, 2.00 syscalls/RTT)
+[231/330] shm/busypoll 64 B cross rep 4 cpus 1,2: one-way p50 0.16 us  p99 0.23 us  p99.99 0.27 us  max 3.08 us  (3776 MHz, 0.00 syscalls/RTT)
+[232/330] tcp/na 65536 B cross rep 4 cpus 1,2: one-way p50 17.85 us  p99 18.34 us  p99.99 21.60 us  max 249.45 us  (3776 MHz, 2.00 syscalls/RTT)
+[233/330] uds/na 256 B cross rep 4 cpus 1,2: one-way p50 2.91 us  p99 4.49 us  p99.99 6.28 us  max 8.57 us  (3776 MHz, 2.00 syscalls/RTT)
+[234/330] shm/futex 16384 B smt rep 4 cpus 1,25: one-way p50 2.99 us  p99 3.08 us  p99.99 5.47 us  max 7.78 us  (3776 MHz, 2.00 syscalls/RTT)
+[235/330] shm/futex 16384 B samecpu rep 4 cpus 1,1: one-way p50 2.06 us  p99 2.37 us  p99.99 4.47 us  max 6.27 us  (3776 MHz, 1.02 syscalls/RTT)
+[236/330] shm/futex 65536 B smt rep 4 cpus 1,25: one-way p50 5.29 us  p99 5.43 us  p99.99 8.88 us  max 9.86 us  (3776 MHz, 2.00 syscalls/RTT)
+[237/330] shm/busypoll 1024 B smt rep 4 cpus 1,25: one-way p50 0.06 us  p99 0.08 us  p99.99 0.08 us  max 1.64 us  (3776 MHz, 0.00 syscalls/RTT)
+[238/330] uds/na 65536 B smt rep 4 cpus 1,25: one-way p50 9.88 us  p99 10.12 us  p99.99 13.45 us  max 22.93 us  (3776 MHz, 2.00 syscalls/RTT)
+[239/330] tcp/na 1024 B cross rep 4 cpus 1,2: one-way p50 5.96 us  p99 6.23 us  p99.99 8.48 us  max 10.05 us  (3776 MHz, 2.00 syscalls/RTT)
+[240/330] tcp/na 256 B samecpu rep 4 cpus 1,1: one-way p50 3.65 us  p99 4.16 us  p99.99 6.79 us  max 11.87 us  (3776 MHz, 2.00 syscalls/RTT)
+[241/330] uds/na 1024 B smt rep 4 cpus 1,25: one-way p50 2.90 us  p99 3.55 us  p99.99 5.53 us  max 8.25 us  (3776 MHz, 2.00 syscalls/RTT)
+[242/330] uds/na 4096 B smt rep 4 cpus 1,25: one-way p50 4.47 us  p99 4.60 us  p99.99 7.73 us  max 14.68 us  (3776 MHz, 2.00 syscalls/RTT)
+[243/330] shm/busypoll 16384 B smt rep 4 cpus 1,25: one-way p50 0.74 us  p99 0.81 us  p99.99 2.68 us  max 5.51 us  (3776 MHz, 0.00 syscalls/RTT)
+[244/330] shm/futex 65536 B samecpu rep 4 cpus 1,1: one-way p50 4.37 us  p99 4.67 us  p99.99 7.91 us  max 11.55 us  (3776 MHz, 1.00 syscalls/RTT)
+[245/330] shm/futex 65536 B cross rep 4 cpus 1,2: one-way p50 12.61 us  p99 13.00 us  p99.99 16.45 us  max 44.82 us  (3776 MHz, 2.00 syscalls/RTT)
+[246/330] uds/na 256 B smt rep 4 cpus 1,25: one-way p50 2.79 us  p99 3.54 us  p99.99 6.40 us  max 8.39 us  (3776 MHz, 2.00 syscalls/RTT)
+[247/330] uds/na 16384 B samecpu rep 4 cpus 1,1: one-way p50 3.50 us  p99 4.25 us  p99.99 7.40 us  max 12.35 us  (3776 MHz, 2.00 syscalls/RTT)
+[248/330] shm/busypoll 4096 B cross rep 4 cpus 1,2: one-way p50 0.92 us  p99 1.03 us  p99.99 2.97 us  max 5.25 us  (3776 MHz, 0.00 syscalls/RTT)
+[249/330] shm/futex 4096 B cross rep 4 cpus 1,2: one-way p50 3.55 us  p99 3.73 us  p99.99 6.51 us  max 14.46 us  (3776 MHz, 2.00 syscalls/RTT)
+[250/330] uds/na 1024 B samecpu rep 4 cpus 1,1: one-way p50 2.33 us  p99 3.08 us  p99.99 5.51 us  max 11.86 us  (3776 MHz, 2.00 syscalls/RTT)
+[251/330] shm/busypoll 64 B smt rep 4 cpus 1,25: one-way p50 0.03 us  p99 0.04 us  p99.99 0.05 us  max 2.04 us  (3776 MHz, 0.00 syscalls/RTT)
+[252/330] shm/futex 256 B cross rep 4 cpus 1,2: one-way p50 2.82 us  p99 2.95 us  p99.99 5.20 us  max 8.08 us  (3776 MHz, 2.00 syscalls/RTT)
+[253/330] tcp/na 65536 B smt rep 4 cpus 1,25: one-way p50 10.64 us  p99 11.77 us  p99.99 15.09 us  max 22.92 us  (3776 MHz, 2.00 syscalls/RTT)
+[254/330] uds/na 4096 B samecpu rep 4 cpus 1,1: one-way p50 2.78 us  p99 3.54 us  p99.99 6.59 us  max 9.19 us  (3776 MHz, 2.00 syscalls/RTT)
+[255/330] tcp/na 256 B cross rep 4 cpus 1,2: one-way p50 5.72 us  p99 5.98 us  p99.99 8.28 us  max 11.80 us  (3776 MHz, 2.00 syscalls/RTT)
+[256/330] tcp/na 65536 B samecpu rep 4 cpus 1,1: one-way p50 9.86 us  p99 10.34 us  p99.99 14.26 us  max 34.05 us  (3776 MHz, 2.00 syscalls/RTT)
+[257/330] uds/na 64 B cross rep 4 cpus 1,2: one-way p50 2.83 us  p99 3.35 us  p99.99 6.22 us  max 10.77 us  (3776 MHz, 2.00 syscalls/RTT)
+[258/330] uds/na 16384 B cross rep 4 cpus 1,2: one-way p50 7.59 us  p99 7.86 us  p99.99 11.01 us  max 20.13 us  (3776 MHz, 2.00 syscalls/RTT)
+[259/330] shm/futex 64 B smt rep 4 cpus 1,25: one-way p50 2.36 us  p99 2.42 us  p99.99 4.61 us  max 6.95 us  (3776 MHz, 2.00 syscalls/RTT)
+[260/330] shm/futex 256 B samecpu rep 4 cpus 1,1: one-way p50 1.28 us  p99 1.63 us  p99.99 3.59 us  max 6.60 us  (3776 MHz, 1.07 syscalls/RTT)
+[261/330] shm/futex 1024 B samecpu rep 4 cpus 1,1: one-way p50 1.32 us  p99 1.67 us  p99.99 3.64 us  max 7.15 us  (3776 MHz, 1.07 syscalls/RTT)
+[262/330] tcp/na 256 B smt rep 4 cpus 1,25: one-way p50 5.32 us  p99 5.57 us  p99.99 8.12 us  max 9.26 us  (3776 MHz, 2.00 syscalls/RTT)
+[263/330] shm/futex 64 B samecpu rep 4 cpus 1,1: one-way p50 1.28 us  p99 1.63 us  p99.99 3.53 us  max 10.69 us  (3776 MHz, 1.09 syscalls/RTT)
+[264/330] tcp/na 4096 B smt rep 4 cpus 1,25: one-way p50 5.67 us  p99 6.21 us  p99.99 8.33 us  max 11.80 us  (3776 MHz, 2.00 syscalls/RTT)
+[265/330] uds/na 64 B smt rep 5 cpus 1,25: one-way p50 2.78 us  p99 3.01 us  p99.99 5.40 us  max 9.28 us  (3776 MHz, 2.00 syscalls/RTT)
+[266/330] tcp/na 65536 B cross rep 5 cpus 1,2: one-way p50 17.77 us  p99 18.27 us  p99.99 21.65 us  max 26.15 us  (3776 MHz, 2.00 syscalls/RTT)
+[267/330] tcp/na 256 B smt rep 5 cpus 1,25: one-way p50 5.31 us  p99 5.56 us  p99.99 7.96 us  max 13.05 us  (3776 MHz, 2.00 syscalls/RTT)
+[268/330] shm/busypoll 256 B cross rep 5 cpus 1,2: one-way p50 0.25 us  p99 0.33 us  p99.99 0.40 us  max 2.30 us  (3776 MHz, 0.00 syscalls/RTT)
+[269/330] tcp/na 256 B cross rep 5 cpus 1,2: one-way p50 5.75 us  p99 6.00 us  p99.99 8.08 us  max 10.04 us  (3776 MHz, 2.00 syscalls/RTT)
+[270/330] tcp/na 16384 B cross rep 5 cpus 1,2: one-way p50 8.63 us  p99 8.90 us  p99.99 12.28 us  max 18.73 us  (3776 MHz, 2.00 syscalls/RTT)
+[271/330] shm/busypoll 1024 B smt rep 5 cpus 1,25: one-way p50 0.07 us  p99 0.08 us  p99.99 0.08 us  max 3.88 us  (3776 MHz, 0.00 syscalls/RTT)
+[272/330] shm/futex 256 B smt rep 5 cpus 1,25: one-way p50 2.36 us  p99 2.42 us  p99.99 4.58 us  max 11.10 us  (3776 MHz, 2.00 syscalls/RTT)
+[273/330] uds/na 256 B samecpu rep 5 cpus 1,1: one-way p50 2.32 us  p99 3.04 us  p99.99 5.46 us  max 13.47 us  (3776 MHz, 2.00 syscalls/RTT)
+[274/330] tcp/na 256 B samecpu rep 5 cpus 1,1: one-way p50 3.65 us  p99 4.15 us  p99.99 6.66 us  max 16.47 us  (3776 MHz, 2.00 syscalls/RTT)
+[275/330] shm/busypoll 64 B smt rep 5 cpus 1,25: one-way p50 0.03 us  p99 0.04 us  p99.99 0.05 us  max 2.02 us  (3776 MHz, 0.00 syscalls/RTT)
+[276/330] shm/futex 64 B cross rep 5 cpus 1,2: one-way p50 2.78 us  p99 2.90 us  p99.99 5.41 us  max 8.86 us  (3776 MHz, 2.00 syscalls/RTT)
+[277/330] shm/busypoll 1024 B cross rep 5 cpus 1,2: one-way p50 0.46 us  p99 0.55 us  p99.99 0.74 us  max 5.06 us  (3776 MHz, 0.00 syscalls/RTT)
+[278/330] tcp/na 4096 B smt rep 5 cpus 1,25: one-way p50 5.68 us  p99 6.20 us  p99.99 8.42 us  max 12.16 us  (3776 MHz, 2.00 syscalls/RTT)
+[279/330] uds/na 4096 B cross rep 5 cpus 1,2: one-way p50 6.04 us  p99 6.52 us  p99.99 8.85 us  max 11.26 us  (3776 MHz, 2.00 syscalls/RTT)
+[280/330] uds/na 16384 B smt rep 5 cpus 1,25: one-way p50 5.22 us  p99 5.47 us  p99.99 8.60 us  max 13.22 us  (3776 MHz, 2.00 syscalls/RTT)
+[281/330] tcp/na 64 B samecpu rep 5 cpus 1,1: one-way p50 3.64 us  p99 4.11 us  p99.99 7.31 us  max 8.87 us  (3776 MHz, 2.00 syscalls/RTT)
+[282/330] shm/futex 1024 B samecpu rep 5 cpus 1,1: one-way p50 1.33 us  p99 1.69 us  p99.99 3.57 us  max 6.35 us  (3776 MHz, 1.08 syscalls/RTT)
+[283/330] shm/busypoll 256 B smt rep 5 cpus 1,25: one-way p50 0.04 us  p99 0.05 us  p99.99 0.05 us  max 1.79 us  (3776 MHz, 0.00 syscalls/RTT)
+[284/330] shm/busypoll 65536 B cross rep 5 cpus 1,2: one-way p50 10.19 us  p99 10.36 us  p99.99 14.45 us  max 38.13 us  (3776 MHz, 0.00 syscalls/RTT)
+[285/330] shm/futex 4096 B smt rep 5 cpus 1,25: one-way p50 2.54 us  p99 2.63 us  p99.99 5.28 us  max 7.77 us  (3776 MHz, 2.00 syscalls/RTT)
+[286/330] uds/na 16384 B samecpu rep 5 cpus 1,1: one-way p50 3.50 us  p99 4.26 us  p99.99 7.49 us  max 8.46 us  (3776 MHz, 2.00 syscalls/RTT)
+[287/330] uds/na 1024 B samecpu rep 5 cpus 1,1: one-way p50 2.44 us  p99 3.18 us  p99.99 5.69 us  max 11.39 us  (3776 MHz, 2.00 syscalls/RTT)
+[288/330] shm/futex 256 B cross rep 5 cpus 1,2: one-way p50 2.82 us  p99 2.95 us  p99.99 5.10 us  max 13.04 us  (3776 MHz, 2.00 syscalls/RTT)
+[289/330] tcp/na 4096 B samecpu rep 5 cpus 1,1: one-way p50 3.97 us  p99 4.47 us  p99.99 7.74 us  max 11.78 us  (3776 MHz, 2.00 syscalls/RTT)
+[290/330] tcp/na 1024 B samecpu rep 5 cpus 1,1: one-way p50 3.68 us  p99 4.20 us  p99.99 6.70 us  max 9.40 us  (3776 MHz, 2.00 syscalls/RTT)
+[291/330] shm/futex 16384 B cross rep 5 cpus 1,2: one-way p50 5.55 us  p99 5.72 us  p99.99 9.04 us  max 13.81 us  (3776 MHz, 2.00 syscalls/RTT)
+[292/330] tcp/na 65536 B smt rep 5 cpus 1,25: one-way p50 10.67 us  p99 11.82 us  p99.99 14.97 us  max 28.64 us  (3776 MHz, 2.00 syscalls/RTT)
+[293/330] shm/futex 64 B samecpu rep 5 cpus 1,1: one-way p50 1.28 us  p99 1.62 us  p99.99 3.55 us  max 6.29 us  (3776 MHz, 1.08 syscalls/RTT)
+[294/330] shm/futex 16384 B samecpu rep 5 cpus 1,1: one-way p50 2.03 us  p99 2.36 us  p99.99 4.40 us  max 8.19 us  (3776 MHz, 1.05 syscalls/RTT)
+[295/330] tcp/na 1024 B cross rep 5 cpus 1,2: one-way p50 5.95 us  p99 6.22 us  p99.99 8.68 us  max 11.60 us  (3776 MHz, 2.00 syscalls/RTT)
+[296/330] shm/futex 16384 B smt rep 5 cpus 1,25: one-way p50 3.00 us  p99 3.09 us  p99.99 5.36 us  max 9.96 us  (3776 MHz, 2.00 syscalls/RTT)
+[297/330] shm/busypoll 64 B cross rep 5 cpus 1,2: one-way p50 0.17 us  p99 0.23 us  p99.99 0.27 us  max 2.88 us  (3776 MHz, 0.00 syscalls/RTT)
+[298/330] shm/busypoll 16384 B smt rep 5 cpus 1,25: one-way p50 0.73 us  p99 0.86 us  p99.99 2.64 us  max 4.62 us  (3776 MHz, 0.00 syscalls/RTT)
+[299/330] shm/busypoll 4096 B cross rep 5 cpus 1,2: one-way p50 0.92 us  p99 1.03 us  p99.99 2.88 us  max 5.91 us  (3776 MHz, 0.00 syscalls/RTT)
+[300/330] tcp/na 64 B cross rep 5 cpus 1,2: one-way p50 5.72 us  p99 5.97 us  p99.99 8.52 us  max 13.25 us  (3776 MHz, 2.00 syscalls/RTT)
+[301/330] uds/na 65536 B samecpu rep 5 cpus 1,1: one-way p50 7.80 us  p99 8.79 us  p99.99 11.85 us  max 17.10 us  (3776 MHz, 2.00 syscalls/RTT)
+[302/330] shm/futex 1024 B cross rep 5 cpus 1,2: one-way p50 3.05 us  p99 3.20 us  p99.99 5.53 us  max 8.59 us  (3776 MHz, 2.00 syscalls/RTT)
+[303/330] shm/futex 4096 B cross rep 5 cpus 1,2: one-way p50 3.53 us  p99 3.70 us  p99.99 6.94 us  max 15.75 us  (3776 MHz, 2.00 syscalls/RTT)
+[304/330] shm/busypoll 65536 B smt rep 5 cpus 1,25: one-way p50 3.12 us  p99 3.21 us  p99.99 5.56 us  max 7.40 us  (3776 MHz, 0.00 syscalls/RTT)
+[305/330] uds/na 64 B cross rep 5 cpus 1,2: one-way p50 2.81 us  p99 3.15 us  p99.99 5.86 us  max 9.96 us  (3776 MHz, 2.00 syscalls/RTT)
+[306/330] shm/busypoll 4096 B smt rep 5 cpus 1,25: one-way p50 0.14 us  p99 0.16 us  p99.99 0.18 us  max 2.51 us  (3776 MHz, 0.00 syscalls/RTT)
+[307/330] shm/busypoll 16384 B cross rep 5 cpus 1,2: one-way p50 3.28 us  p99 3.36 us  p99.99 5.66 us  max 13.29 us  (3776 MHz, 0.00 syscalls/RTT)
+[308/330] tcp/na 1024 B smt rep 5 cpus 1,25: one-way p50 5.34 us  p99 5.65 us  p99.99 8.73 us  max 13.61 us  (3776 MHz, 2.00 syscalls/RTT)
+[309/330] tcp/na 4096 B cross rep 5 cpus 1,2: one-way p50 6.68 us  p99 7.03 us  p99.99 9.28 us  max 11.18 us  (3776 MHz, 2.00 syscalls/RTT)
+[310/330] shm/futex 65536 B smt rep 5 cpus 1,25: one-way p50 5.30 us  p99 5.46 us  p99.99 9.02 us  max 13.98 us  (3776 MHz, 2.00 syscalls/RTT)
+[311/330] uds/na 4096 B smt rep 5 cpus 1,25: one-way p50 4.50 us  p99 4.62 us  p99.99 7.16 us  max 11.45 us  (3776 MHz, 2.00 syscalls/RTT)
+[312/330] uds/na 256 B smt rep 5 cpus 1,25: one-way p50 2.77 us  p99 2.96 us  p99.99 6.21 us  max 8.43 us  (3776 MHz, 2.00 syscalls/RTT)
+[313/330] shm/futex 4096 B samecpu rep 5 cpus 1,1: one-way p50 1.45 us  p99 1.78 us  p99.99 3.62 us  max 7.03 us  (3776 MHz, 1.05 syscalls/RTT)
+[314/330] shm/futex 1024 B smt rep 5 cpus 1,25: one-way p50 2.40 us  p99 2.46 us  p99.99 4.72 us  max 9.84 us  (3776 MHz, 2.00 syscalls/RTT)
+[315/330] tcp/na 65536 B samecpu rep 5 cpus 1,1: one-way p50 9.85 us  p99 10.34 us  p99.99 14.04 us  max 28.45 us  (3776 MHz, 2.00 syscalls/RTT)
+[316/330] uds/na 1024 B cross rep 5 cpus 1,2: one-way p50 2.94 us  p99 4.47 us  p99.99 6.22 us  max 7.83 us  (3776 MHz, 2.00 syscalls/RTT)
+[317/330] uds/na 16384 B cross rep 5 cpus 1,2: one-way p50 7.65 us  p99 7.93 us  p99.99 11.16 us  max 18.15 us  (3776 MHz, 2.00 syscalls/RTT)
+[318/330] uds/na 1024 B smt rep 5 cpus 1,25: one-way p50 2.88 us  p99 3.52 us  p99.99 5.42 us  max 6.94 us  (3776 MHz, 2.00 syscalls/RTT)
+[319/330] tcp/na 16384 B samecpu rep 5 cpus 1,1: one-way p50 4.51 us  p99 5.02 us  p99.99 7.85 us  max 13.02 us  (3776 MHz, 2.00 syscalls/RTT)
+[320/330] shm/futex 64 B smt rep 5 cpus 1,25: one-way p50 2.35 us  p99 2.41 us  p99.99 4.47 us  max 7.97 us  (3776 MHz, 2.00 syscalls/RTT)
+[321/330] uds/na 65536 B smt rep 5 cpus 1,25: one-way p50 9.90 us  p99 10.10 us  p99.99 13.22 us  max 20.31 us  (3776 MHz, 2.00 syscalls/RTT)
+[322/330] uds/na 64 B samecpu rep 5 cpus 1,1: one-way p50 2.31 us  p99 3.03 us  p99.99 5.89 us  max 8.71 us  (3776 MHz, 2.00 syscalls/RTT)
+[323/330] uds/na 256 B cross rep 5 cpus 1,2: one-way p50 2.92 us  p99 4.50 us  p99.99 6.40 us  max 7.71 us  (3776 MHz, 2.00 syscalls/RTT)
+[324/330] shm/futex 65536 B cross rep 5 cpus 1,2: one-way p50 12.65 us  p99 13.04 us  p99.99 16.52 us  max 39.61 us  (3776 MHz, 2.00 syscalls/RTT)
+[325/330] uds/na 4096 B samecpu rep 5 cpus 1,1: one-way p50 2.78 us  p99 3.56 us  p99.99 6.31 us  max 8.36 us  (3776 MHz, 2.00 syscalls/RTT)
+[326/330] uds/na 65536 B cross rep 5 cpus 1,2: one-way p50 14.58 us  p99 15.01 us  p99.99 18.25 us  max 30.79 us  (3776 MHz, 2.00 syscalls/RTT)
+[327/330] shm/futex 65536 B samecpu rep 5 cpus 1,1: one-way p50 4.40 us  p99 4.71 us  p99.99 7.74 us  max 8.41 us  (3776 MHz, 1.00 syscalls/RTT)
+[328/330] tcp/na 64 B smt rep 5 cpus 1,25: one-way p50 5.36 us  p99 5.48 us  p99.99 7.98 us  max 11.75 us  (3776 MHz, 2.00 syscalls/RTT)
+[329/330] shm/futex 256 B samecpu rep 5 cpus 1,1: one-way p50 1.29 us  p99 1.64 us  p99.99 3.30 us  max 5.57 us  (3776 MHz, 1.07 syscalls/RTT)
+[330/330] tcp/na 16384 B smt rep 5 cpus 1,25: one-way p50 6.40 us  p99 6.55 us  p99.99 9.25 us  max 13.52 us  (3776 MHz, 2.00 syscalls/RTT)
+
+== interrupts on benchmark CPUs during the sweep
+cpu1 total 1780360: LOC=41723 RES=1 CAL=1738395 TLB=240 MCP=1
+cpu2 total 1173551: LOC=35985 CAL=1137565 MCP=1
+cpu25 total 656297: LOC=35981 RES=1 CAL=620314 MCP=1
+
+== done: results/20261023-172727_mitigations-auto_isolated
+  summary.csv   one row per run      run_meta.csv  CPUs, clocks, syscalls/RTT per run
+  raw/          every sample         env.txt, warnings.txt, timer_overhead.txt
+  plots:        python3 plot.py results/20261023-172727_mitigations-auto_isolated

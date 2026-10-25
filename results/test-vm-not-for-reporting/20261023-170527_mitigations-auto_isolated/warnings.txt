@@ -1,0 +1,5 @@
+placement 'cross' unavailable and will be skipped: no eligible CPU on another physical core in package 0
+virtualization detected (amazon): every run is marked in summary.csv; use bare metal (an EC2 .metal instance) for reported numbers
+cpu1: governor is 'none (no cpufreq driver)', not 'performance'.  Fix: sudo cpupower frequency-set -g performance
+cpu3: governor is 'none (no cpufreq driver)', not 'performance'.  Fix: sudo cpupower frequency-set -g performance
+cannot determine the turbo/boost state (no intel_pstate/no_turbo or cpufreq/boost)

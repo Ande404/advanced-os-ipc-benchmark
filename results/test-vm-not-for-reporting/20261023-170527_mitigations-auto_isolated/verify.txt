@@ -1,0 +1,252 @@
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: tcp/na 64 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: tcp/na 256 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: tcp/na 1024 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: tcp/na 4096 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: tcp/na 16384 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: tcp/na 65536 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: uds/na 64 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: uds/na 256 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: uds/na 1024 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: uds/na 4096 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: uds/na 16384 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: uds/na 65536 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/futex 64 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/futex 256 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/futex 1024 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/futex 4096 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/futex 16384 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/futex 65536 B samecpu cpus 1,1: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: tcp/na 64 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: tcp/na 256 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: tcp/na 1024 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: tcp/na 4096 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: tcp/na 16384 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: tcp/na 65536 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: uds/na 64 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: uds/na 256 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: uds/na 1024 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: uds/na 4096 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: uds/na 16384 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: uds/na 65536 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/futex 64 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/futex 256 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/futex 1024 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/futex 4096 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/futex 16384 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/futex 65536 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/busypoll 64 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/busypoll 256 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/busypoll 1024 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/busypoll 4096 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/busypoll 16384 B smt cpus 1,3: 20000 round trips, every byte matched
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+verify ok: shm/busypoll 65536 B smt cpus 1,3: 20000 round trips, every byte matched

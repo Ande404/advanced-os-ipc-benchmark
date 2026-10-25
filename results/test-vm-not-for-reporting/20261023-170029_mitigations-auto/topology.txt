@@ -1,0 +1,12 @@
+# eligible = online CPUs in the affinity mask, largest cpu_capacity only
+isolated -
+nohz_full -
+cpu 0 package 0 core_siblings 0,2 llc_shared_with 0-3 capacity 1024 eligible 1
+cpu 1 package 0 core_siblings 1,3 llc_shared_with 0-3 capacity 1024 eligible 1
+cpu 2 package 0 core_siblings 0,2 llc_shared_with 0-3 capacity 1024 eligible 1
+cpu 3 package 0 core_siblings 1,3 llc_shared_with 0-3 capacity 1024 eligible 1
+placement samecpu 1 1 llc_shared 1
+placement smt 1 3 llc_shared 1
+placement cross 1 0 llc_shared 1
+suggested_isolation 0-3
+suggested_housekeeping -

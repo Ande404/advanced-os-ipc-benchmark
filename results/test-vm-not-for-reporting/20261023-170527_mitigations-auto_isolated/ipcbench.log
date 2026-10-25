@@ -1,0 +1,252 @@
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+uds/na 16384 B smt rep 1 cpus 1,3: one-way p50 6.67 us  p99 11.19 us  p99.99 15.53 us  max 18.54 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+tcp/na 64 B samecpu rep 1 cpus 1,1: one-way p50 3.11 us  p99 3.67 us  p99.99 9.33 us  max 14.33 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+tcp/na 16384 B samecpu rep 1 cpus 1,1: one-way p50 3.78 us  p99 4.31 us  p99.99 9.77 us  max 11.07 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/busypoll 1024 B smt rep 1 cpus 1,3: one-way p50 0.07 us  p99 0.09 us  p99.99 0.29 us  max 7.70 us  (3500 MHz, 0.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/futex 64 B smt rep 1 cpus 1,3: one-way p50 7.59 us  p99 7.93 us  p99.99 12.60 us  max 13.14 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/futex 1024 B samecpu rep 1 cpus 1,1: one-way p50 1.24 us  p99 1.56 us  p99.99 6.32 us  max 8.88 us  (3500 MHz, 1.09 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+uds/na 1024 B samecpu rep 1 cpus 1,1: one-way p50 2.15 us  p99 2.87 us  p99.99 8.66 us  max 10.21 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/busypoll 16384 B smt rep 1 cpus 1,3: one-way p50 0.63 us  p99 0.64 us  p99.99 6.59 us  max 7.88 us  (3500 MHz, 0.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+uds/na 64 B samecpu rep 1 cpus 1,1: one-way p50 2.06 us  p99 2.78 us  p99.99 8.97 us  max 80.56 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/futex 16384 B smt rep 1 cpus 1,3: one-way p50 8.15 us  p99 8.48 us  p99.99 13.10 us  max 13.89 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+tcp/na 64 B smt rep 1 cpus 1,3: one-way p50 10.59 us  p99 10.97 us  p99.99 15.95 us  max 19.23 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+tcp/na 4096 B smt rep 1 cpus 1,3: one-way p50 10.89 us  p99 11.43 us  p99.99 16.31 us  max 17.27 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+uds/na 65536 B smt rep 1 cpus 1,3: one-way p50 13.01 us  p99 17.02 us  p99.99 21.38 us  max 23.14 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+tcp/na 65536 B samecpu rep 1 cpus 1,1: one-way p50 8.93 us  p99 9.48 us  p99.99 15.12 us  max 18.90 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+uds/na 256 B samecpu rep 1 cpus 1,1: one-way p50 2.14 us  p99 2.85 us  p99.99 8.60 us  max 9.95 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/futex 65536 B smt rep 1 cpus 1,3: one-way p50 10.26 us  p99 10.61 us  p99.99 15.45 us  max 16.24 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/busypoll 256 B smt rep 1 cpus 1,3: one-way p50 0.04 us  p99 0.06 us  p99.99 0.24 us  max 5.87 us  (3500 MHz, 0.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+uds/na 65536 B samecpu rep 1 cpus 1,1: one-way p50 6.50 us  p99 8.52 us  p99.99 13.38 us  max 19.24 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/futex 4096 B samecpu rep 1 cpus 1,1: one-way p50 1.33 us  p99 1.65 us  p99.99 6.20 us  max 7.15 us  (3500 MHz, 1.07 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/busypoll 65536 B smt rep 1 cpus 1,3: one-way p50 2.64 us  p99 2.67 us  p99.99 8.97 us  max 9.79 us  (3500 MHz, 0.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+tcp/na 16384 B smt rep 1 cpus 1,3: one-way p50 11.52 us  p99 11.86 us  p99.99 17.44 us  max 109.15 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+tcp/na 65536 B smt rep 1 cpus 1,3: one-way p50 15.20 us  p99 16.68 us  p99.99 21.07 us  max 31.38 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/futex 16384 B samecpu rep 1 cpus 1,1: one-way p50 1.81 us  p99 2.58 us  p99.99 7.26 us  max 8.09 us  (3500 MHz, 1.11 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+uds/na 64 B smt rep 1 cpus 1,3: one-way p50 7.57 us  p99 8.05 us  p99.99 12.64 us  max 13.39 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+uds/na 4096 B samecpu rep 1 cpus 1,1: one-way p50 2.31 us  p99 3.03 us  p99.99 9.35 us  max 10.68 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+tcp/na 256 B samecpu rep 1 cpus 1,1: one-way p50 3.10 us  p99 3.66 us  p99.99 9.16 us  max 13.97 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+uds/na 16384 B samecpu rep 1 cpus 1,1: one-way p50 2.88 us  p99 3.53 us  p99.99 9.77 us  max 10.92 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/futex 4096 B smt rep 1 cpus 1,3: one-way p50 7.71 us  p99 8.08 us  p99.99 12.68 us  max 13.25 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/futex 256 B samecpu rep 1 cpus 1,1: one-way p50 1.23 us  p99 1.55 us  p99.99 6.38 us  max 8.32 us  (3500 MHz, 1.09 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/busypoll 64 B smt rep 1 cpus 1,3: one-way p50 0.04 us  p99 0.05 us  p99.99 0.20 us  max 3.90 us  (3500 MHz, 0.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/futex 65536 B samecpu rep 1 cpus 1,1: one-way p50 3.93 us  p99 4.28 us  p99.99 9.37 us  max 12.60 us  (3500 MHz, 1.02 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+tcp/na 4096 B samecpu rep 1 cpus 1,1: one-way p50 3.27 us  p99 3.80 us  p99.99 9.37 us  max 14.66 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+tcp/na 1024 B samecpu rep 1 cpus 1,1: one-way p50 3.09 us  p99 3.59 us  p99.99 8.92 us  max 11.09 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+uds/na 256 B smt rep 1 cpus 1,3: one-way p50 7.35 us  p99 8.15 us  p99.99 12.78 us  max 16.18 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/futex 256 B smt rep 1 cpus 1,3: one-way p50 7.58 us  p99 7.93 us  p99.99 12.46 us  max 66.15 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/futex 64 B samecpu rep 1 cpus 1,1: one-way p50 1.21 us  p99 1.52 us  p99.99 6.31 us  max 7.79 us  (3500 MHz, 1.09 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+tcp/na 256 B smt rep 1 cpus 1,3: one-way p50 10.58 us  p99 10.96 us  p99.99 15.85 us  max 19.66 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+uds/na 1024 B smt rep 1 cpus 1,3: one-way p50 7.31 us  p99 7.92 us  p99.99 12.39 us  max 22.55 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+uds/na 4096 B smt rep 1 cpus 1,3: one-way p50 4.95 us  p99 10.65 us  p99.99 15.05 us  max 18.24 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+tcp/na 1024 B smt rep 1 cpus 1,3: one-way p50 10.52 us  p99 10.93 us  p99.99 15.90 us  max 16.77 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/futex 1024 B smt rep 1 cpus 1,3: one-way p50 7.63 us  p99 7.98 us  p99.99 12.70 us  max 92.16 us  (3500 MHz, 2.00 syscalls/RTT)
+ipcbench: ######################################################################
+ipcbench: ##  VIRTUALIZED (amazon): RESULTS ARE NOT SUITABLE FOR REPORTING.
+ipcbench: ##  CPUs are vCPUs the host can preempt or migrate at any time; topology,
+ipcbench: ##  frequency, idle states and the clock are what the guest is shown.
+ipcbench: ######################################################################
+shm/busypoll 4096 B smt rep 1 cpus 1,3: one-way p50 0.15 us  p99 0.17 us  p99.99 0.37 us  max 4.66 us  (3500 MHz, 0.00 syscalls/RTT)

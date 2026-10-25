@@ -1,0 +1,12 @@
+# Build output
+*.o
+/ipcbench
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+
+# Per-sample CSVs (~890 MB): published as release assets instead (see START_HERE.md)
+results/**/raw/
